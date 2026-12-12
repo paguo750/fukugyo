@@ -786,5 +786,55 @@
 </footer>
 
 <script src="/recirc.js" defer></script>
+<script>
+/* cards-analytics-v1: 副業カード一覧の計測（2026-12-13）。
+   open=頁到達 / study_start=カード一覧が画面に入った /
+   complete=最後のカードに到達。めくり・判定・☆は実態が無いので発火しない。
+   保存データ不変。 */
+(function () {
+  var cards = document.querySelectorAll('.term-cards .term-card');
+  if (!cards.length) return;
+  var setId = location.pathname.replace(/^\//, '').replace(/\.html$/, '');
+  function gaEv(n, extra) {
+    try {
+      if (typeof window.gtag !== 'function') return;
+      var p = { site: location.hostname, host: location.hostname,
+                page_path: location.pathname, set_id: setId,
+                source: 'card_page', total: cards.length };
+      if (extra) for (var k in extra) p[k] = extra[k];
+      window.gtag('event', n, p);
+    } catch (e) { /* ignore */ }
+  }
+  gaEv('wordbook_open', {});
+  var started = false, completed = false;
+  function markStart() {
+    if (!started) { started = true; gaEv('wordbook_study_start', {}); }
+  }
+  function markComplete() {
+    markStart();
+    if (!completed) { completed = true; gaEv('wordbook_complete', {}); }
+  }
+  function checkCards() {
+    var h = window.innerHeight || 0;
+    if (cards[0].getBoundingClientRect().top < h) markStart();
+    if (cards[cards.length - 1].getBoundingClientRect().bottom <= h) markComplete();
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        if (en.target === cards[0]) markStart();
+        if (en.target === cards[cards.length - 1]) markComplete();
+      });
+    });
+    io.observe(cards[0]);
+    io.observe(cards[cards.length - 1]);
+  }
+  /* 一気に最下部へ跳ぶと IO が最後のカードを見逃すため、スクロールでも判定する */
+  window.addEventListener('scroll', checkCards, { passive: true });
+  window.addEventListener('resize', checkCards);
+  checkCards();
+})();
+</script>
 </body>
 </html>
