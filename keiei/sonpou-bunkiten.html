@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8a3f14">
+<title>損益分岐点の計算｜固定費・変動費率・限界利益と計算機｜ぱぐおと副業</title>
+<meta name="description" content="損益分岐点売上高の計算方法を、固定費・変動費率・限界利益の考え方と検算つきの計算例で解説。固定費と変動費率を入れるだけの簡単な計算機（境界値対応）も用意しました。">
+<link rel="canonical" href="https://fukugyo.pug-o.jp/keiei/sonpou-bunkiten.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ぱぐおと副業">
+<meta property="og:title" content="損益分岐点の計算｜固定費・変動費率・限界利益と計算機｜ぱぐおと副業">
+<meta property="og:description" content="損益分岐点売上高の計算方法を、固定費・変動費率・限界利益の考え方と検算つきの計算例で解説。固定費と変動費率を入れるだけの簡単な計算機（境界値対応）も用意しました。">
+<meta property="og:url" content="https://fukugyo.pug-o.jp/keiei/sonpou-bunkiten.html">
+<meta property="og:image" content="https://fukugyo.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="損益分岐点の計算｜固定費・変動費率・限界利益と計算機｜ぱぐおと副業">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fukugyo.pug-o.jp/images/ogp.png">
+<meta name="twitter:image:alt" content="損益分岐点の計算｜固定費・変動費率・限界利益と計算機｜ぱぐおと副業">
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://fukugyo.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "経営ガイド", "item": "https://fukugyo.pug-o.jp/keiei/"}, {"@type": "ListItem", "position": 3, "name": "損益分岐点の計算"}]}, {"@context": "https://schema.org", "@type": "Article", "headline": "損益分岐点の計算", "description": "損益分岐点売上高の計算方法を、固定費・変動費率・限界利益の考え方と検算つきの計算例で解説。固定費と変動費率を入れるだけの簡単な計算機（境界値対応）も用意しました。", "url": "https://fukugyo.pug-o.jp/keiei/sonpou-bunkiten.html", "dateModified": "2026-12-12", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "ぱぐおと副業"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "変動費率が分からない場合はどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "直近数か月の売上高と変動費（仕入・外注など）の合計から、変動費率＝変動費÷売上高で概算できます。商品ごとに率が大きく違う場合は、売上構成比で加重した平均を使うと実態に近づきます。"}}, {"@type": "Question", "name": "固定費に自分の生活費は入れますか？", "acceptedAnswer": {"@type": "Answer", "text": "個人事業主の場合、事業主自身の取り分は給与として費用計上されません。ただし「生活に必要な額まで稼ぐ」ラインを知りたい場合は、その額を固定費に上乗せして計算すると、実質的な必要売上高が見えます。"}}, {"@type": "Question", "name": "損益分岐点を超えれば安心ですか？", "acceptedAnswer": {"@type": "Answer", "text": "利益ゼロのラインを超えたという意味にすぎません。借入返済や納税の現金支出、売上の変動への耐性（安全余裕率）、資金繰りの谷もあわせて確認してください。"}}]}]</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<header class="hb hb--fukugyo">
+<div class="hb-row1"><a class="hb-brand" href="/">ぱぐおと副業<small>副業・独立・経営ガイド</small></a><a class="hb-search" href="/keiei/" aria-label="探す">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/">トップ</a>
+      <a href="/fukugyo/">副業ガイド</a>
+      <a href="/kaigyo/">開業手続きガイド</a>
+      <a href="/startup/">起業・副業の基礎</a>
+      <a href="/keiei/">経営ガイド</a></nav>
+</header>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
+
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="パンくず"><a href="/">トップ</a> ＞ <a href="/keiei/">経営ガイド</a> ＞ <span aria-current="page">損益分岐点の計算</span></nav>
+<section class="hub-head">
+  <p class="hub-eyebrow">経営ガイド｜損益分岐点</p>
+  <h1>損益分岐点の計算</h1>
+  <p class="lead">結論から書くと、損益分岐点売上高は「固定費 ÷（1 − 変動費率）」で求められます。変動費率40％・固定費60万円なら、分岐点は100万円です。このページでは固定費と変動費の分け方、限界利益の意味、計算例の検算、そして数字を入れて試せる計算機を用意します。</p>
+</section>
+<section class="points-box">
+  <h2>要点・結論</h2>
+  <ul><li><strong>損益分岐点売上高＝固定費÷（1−変動費率）</strong>。分母（1−変動費率）が限界利益率。</li><li><strong>限界利益</strong>＝売上高−変動費。固定費を回収し、利益を生む原資になる。</li><li>固定費が増えるほど、変動費率が高いほど、分岐点は上がる。</li><li>現在の売上と分岐点の差の割合が<strong>安全余裕率</strong>で、売上の落ち込みへの耐性を表す。</li><li>計算機は空入力・0・変動費率100％以上などの境界値でも壊れず、理由を表示する。</li></ul>
+</section>
+
+<section><h2>固定費と変動費の分け方</h2>
+<p>損益分岐点の計算では、費用を2つに分けます。売上の増減にほぼ比例して増減する費用が<strong>変動費</strong>（仕入原価、外注費、販売手数料、売上に連動する配送費など）、売上がゼロでも発生する費用が<strong>固定費</strong>（家賃、正社員の給与、保険料、リース料、減価償却費など）です。</p>
+<p>実際には、水道光熱費やパートの人件費のように両方の性格を持つ費用もあります。厳密な分類にこだわりすぎず、「売上が2倍になったら、この費用もほぼ2倍になるか」という問いかけで大まかに分けるのが実務的です。分け方を変えると分岐点も動くため、毎回同じ基準で分けることが大切です。</p>
+<table><tr><th>区分</th><th>例</th><th>売上が増えると</th></tr>
+<tr><td>変動費</td><td>仕入原価、外注費、販売手数料、原材料費</td><td>ほぼ比例して増える</td></tr>
+<tr><td>固定費</td><td>家賃、給与（固定給）、保険料、リース料</td><td>基本的には変わらない</td></tr>
+<tr><td>準変動・準固定</td><td>水道光熱費、パート人件費、広告費</td><td>段階的に増える。基準を決めて振り分ける</td></tr></table></section>
+<section><h2>限界利益と計算式</h2>
+<p>売上高から変動費を引いた残りを<strong>限界利益</strong>といいます。限界利益は、まず固定費の回収に充てられ、固定費を超えた分が利益になります。売上高に対する限界利益の割合が限界利益率で、変動費率（変動費÷売上高）とは「限界利益率＝1−変動費率」の関係にあります。</p>
+<p>損益分岐点は「限界利益＝固定費」になる売上高なので、次の式で求められます。</p>
+<div class="note"><strong>損益分岐点売上高 ＝ 固定費 ÷ 限界利益率 ＝ 固定費 ÷（1 − 変動費率）</strong></div>
+<h3>計算例と検算</h3>
+<p>月の固定費60万円、変動費率40％（限界利益率60％）の事業を例にします。分岐点は60万円÷0.6＝100万円です。検算すると、売上100万円のとき変動費は40万円、限界利益は60万円で、固定費60万円とちょうど一致し、利益はゼロになります。</p>
+<p>売上が125万円なら、限界利益は125万円×0.6＝75万円、利益は75万円−60万円＝15万円です。安全余裕率は（125万円−100万円）÷125万円＝20％で、「売上が20％落ちるまでは赤字にならない」という耐性を表します。逆に売上が80万円なら限界利益48万円で、固定費60万円に12万円届かず赤字です。</p>
+<table><tr><th>売上高</th><th>変動費（40％）</th><th>限界利益</th><th>固定費</th><th>利益</th></tr>
+<tr><td>80万円</td><td>32万円</td><td>48万円</td><td>60万円</td><td>−12万円</td></tr>
+<tr><td>100万円（分岐点）</td><td>40万円</td><td>60万円</td><td>60万円</td><td>0円</td></tr>
+<tr><td>125万円</td><td>50万円</td><td>75万円</td><td>60万円</td><td>＋15万円</td></tr></table></section>
+<section><h2>計算機で試す</h2>
+<p>固定費（円）と変動費率（％）を入れると、損益分岐点売上高と限界利益率を計算します。現在の売上高も入れると、安全余裕率と利益の目安も表示します。空欄や0、変動費率100％以上の場合は、計算できない理由を表示します。</p>
+<div class="points-box">
+<p><label>固定費（円）<br><input id="bep-fixed" type="number" inputmode="numeric" min="0" step="any" value="600000" style="width:100%;max-width:320px;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--ink)"></label></p>
+<p><label>変動費率（％）<br><input id="bep-rate" type="number" inputmode="decimal" min="0" step="any" value="40" style="width:100%;max-width:320px;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--ink)"></label></p>
+<p><label>現在の売上高（円・任意）<br><input id="bep-sales" type="number" inputmode="numeric" min="0" step="any" value="1250000" style="width:100%;max-width:320px;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--ink)"></label></p>
+<p id="bep-result" aria-live="polite" style="font-weight:700"></p>
+</div>
+<script>
+(function(){
+  var f=document.getElementById('bep-fixed'),r=document.getElementById('bep-rate'),s=document.getElementById('bep-sales'),out=document.getElementById('bep-result');
+  function yen(n){return Math.round(n).toLocaleString('ja-JP')+'円';}
+  function calc(){
+    if(f.value.trim()===''||r.value.trim()===''){out.textContent='固定費と変動費率を入力してください。';return;}
+    var fixed=Number(f.value),rate=Number(r.value);
+    if(!isFinite(fixed)||!isFinite(rate)){out.textContent='数字で入力してください。';return;}
+    if(fixed<0||rate<0){out.textContent='固定費と変動費率は0以上で入力してください。';return;}
+    if(rate>=100){out.textContent='変動費率が100％以上では、売るほど損失が増えるため損益分岐点は存在しません。価格か原価の見直しが必要です。';return;}
+    var margin=1-rate/100,bep=fixed/margin;
+    var msg='損益分岐点売上高：'+yen(bep)+'（限界利益率 '+(margin*100).toFixed(1)+'%）';
+    if(s.value.trim()!==''){
+      var sales=Number(s.value);
+      if(!isFinite(sales)||sales<0){msg+='／現在の売上高は0以上の数字で入力してください。';}
+      else if(sales===0){msg+='／現在の売上高が0円のため、安全余裕率は計算できません。利益は '+(fixed===0?'0円':'−'+yen(fixed))+' です。';}
+      else{
+        var profit=sales*margin-fixed,safety=(sales-bep)/sales*100;
+        msg+='／利益の目安：'+yen(profit)+'／安全余裕率：'+safety.toFixed(1)+'%';
+      }
+    }
+    out.textContent=msg;
+  }
+  [f,r,s].forEach(function(el){el.addEventListener('input',calc);});
+  calc();
+})();
+</script>
+<p>初期値は本文の計算例（固定費60万円・変動費率40％・売上125万円）で、分岐点100万円・利益15万円・安全余裕率20％と表示されれば正しく動いています。固定費0円なら分岐点は0円、変動費率0％なら分岐点は固定費と同額になります。</p></section>
+<section><h2>分岐点を下げる2つの方向</h2>
+<p>式から分かるように、分岐点を下げる方法は「固定費を下げる」か「限界利益率を上げる（変動費率を下げる）」の2つです。固定費の削減は家賃の交渉や固定給の体制見直しなど、すぐには動かしにくいものが多い一方、限界利益率は価格設定と原価で変わります。値引きは変動費率を押し上げ、分岐点を大きく上げることがあります（<a href="/keiei/kakaku-settei.html">価格設定の考え方</a>参照）。</p>
+<p>また、分岐点はあくまで「利益ゼロ」のラインです。借入返済や税金の支払いは利益とは別に現金が出ていくため、分岐点を超えていても<a href="/keiei/shikinguri.html">資金繰り</a>が苦しいことはあります。利益の物差しと現金の物差しは分けて確認してください。</p>
+<div class="note">変動費率は商品構成や価格改定で変わります。直近数か月の実績から変動費率を出し直し、分岐点を定期的に更新するのが実務的です。</div></section>
+
+<section><h2>固定費を増やす前に分岐点を試算する</h2><p>事務所を借りる、人を雇う、設備をリースするといった判断は、固定費を一段引き上げます。その前に、増えた固定費で損益分岐点がいくらになるかを試算してください。たとえば固定費が60万円から90万円に増え、変動費率40％のままなら、分岐点は100万円から150万円に上がります。現在の売上が125万円なら、固定費を増やした直後から赤字に転じる計算です。</p><p>この試算をしておくと、「売上をあと何万円増やせば固定費の増加を吸収できるか」「その売上増に必要な受注・集客の根拠があるか」という順序で判断できます。人を雇う場合は給与だけでなく社会保険料の事業主負担も固定費に含めます。手続きと期限は<a href="/keiei/yatou-tetsuzuki.html">従業員を雇う手続き</a>で確認してください。</p><p>また、変動費率は商品構成で変わります。原価率の高い商品の割合が増えると、売上高が同じでも分岐点は上がります。売上高だけでなく、限界利益の額で月次を確認する習慣を持つと、構成変化の影響に気づきやすくなります。</p></section>
+<section><h2>まとめ</h2><p>損益分岐点は、月次だけでなく年次でも使えます。年間の固定費と変動費率から年間の分岐点売上高を出し、月次に割って目標水準として置くと、季節変動のある事業でも年全体の到達度を測れます。繁忙期に分岐点を大きく超え、閑散期に下回る形自体は問題ではなく、年全体で固定費を回収できているかが論点になります。この確認を定期的に行うことで、数字の変化に早く気づき、対応の選択肢を広く保つことができます。</p>
+</section>
+<section>
+  <h2>よくある質問</h2>
+  <div class="qa-list"><div class="qa-item"><p class="qa-q">Q. 変動費率が分からない場合はどうすればよいですか？</p><details class="qa-a"><summary>答えを見る</summary><div class="qa-ans">直近数か月の売上高と変動費（仕入・外注など）の合計から、変動費率＝変動費÷売上高で概算できます。商品ごとに率が大きく違う場合は、売上構成比で加重した平均を使うと実態に近づきます。</div></details></div><div class="qa-item"><p class="qa-q">Q. 固定費に自分の生活費は入れますか？</p><details class="qa-a"><summary>答えを見る</summary><div class="qa-ans">個人事業主の場合、事業主自身の取り分は給与として費用計上されません。ただし「生活に必要な額まで稼ぐ」ラインを知りたい場合は、その額を固定費に上乗せして計算すると、実質的な必要売上高が見えます。</div></details></div><div class="qa-item"><p class="qa-q">Q. 損益分岐点を超えれば安心ですか？</p><details class="qa-a"><summary>答えを見る</summary><div class="qa-ans">利益ゼロのラインを超えたという意味にすぎません。借入返済や納税の現金支出、売上の変動への耐性（安全余裕率）、資金繰りの谷もあわせて確認してください。</div></details></div></div>
+</section>
+<section class="post-sources">
+  <h2>出典（一次情報・確認日）</h2>
+  <ul><li><a href="http://www.chusho.meti.go.jp/pamflet/hakusyo/2024/shokibo/b2_1_1.html" target="_blank" rel="noopener">中小企業庁</a>「2024年版 小規模企業白書（損益分岐点比率の定義と推移）」（2026年12月12日確認）</li></ul>
+  <p class="src">上記の公表資料をもとに、2026年12月12日に確認して整理しました。制度・期限・料率は年度や条件で変わる場合があります。実際の手続き・判断では、必ず最新の公式案内を確認し、個別のケースは税務署・年金事務所・労働基準監督署・税理士・社会保険労務士などの窓口に相談してください。</p>
+</section>
+  <h2>あわせて読む</h2>
+  <ul class="set-list"><li><a href="/keiei/">経営ガイド（ハブ）</a></li><li><a href="/keiei/shikinguri.html">資金繰り表の作り方</a></li><li><a href="/keiei/kakaku-settei.html">価格設定の考え方</a></li></ul>
+  <details class="more-list"><summary>もっと見る（残り2件）</summary><ul class="set-list"><li><a href="/keiei/arari-eigyo-rieki.html">粗利と営業利益の違い</a></li><li><a href="/keiei/yatou-tetsuzuki.html">従業員を雇う手続き</a></li></ul></details>
+<aside class="source-note"><p>最終更新：2026年12月12日</p></aside>
+</div>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-nav" aria-label="フッターメニュー">
+      <a href="/about/">ぱぐおと副業について</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+      <a href="https://lin.ee/oo0LmqKr" target="_blank" rel="noopener">ぱぐお公式LINE（友だち追加）</a>
+    </nav>
+    <p class="src">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://juken.pug-o.jp/">ぱぐおと受験</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a></p>
+    <p class="copyright">&copy; 2026 ぱぐお（ぱぐのしっぽ）</p>
+  </div>
+</footer>
+</body>
+</html>
