@@ -103,3 +103,51 @@ th{background:#f7e6d4;color:#4a2c14}
 .hb-nav a.nav-push,.hb-nav a.nav-main,.site-header .site-nav a.nav-push,.site-header .site-nav a.nav-main{background:var(--hb-accent);color:#fff}
 @media (min-width:728px){.hb-row1{height:56px}.hb-brand,.site-header .brand{min-height:56px}.hb-brand small,.site-header .brand small{display:inline}.hb-nav,.site-header .site-nav{mask-image:none;-webkit-mask-image:none}}
 @media (prefers-color-scheme:dark){.hb--fukugyo,.site-header{--hb-bg:#2a1e15;--hb-ink:#f5e9dc;--hb-ink-soft:#c9ab90;--hb-line:#b3541e;--hb-accent:#e08a4f;--hb-pill-bg:#3d2b1c;--hb-pill-ink:#f5e9dc;}}
+
+/* startup移転 20261212: 単語カード・実践ドリル・ガイド部品（ビジぱぐから領地移動） */
+.hub-eyebrow{font-size:.8rem;letter-spacing:.14em;color:var(--muted);margin-bottom:4px}
+.crumbs{font-size:.85rem;color:var(--muted);margin:18px 0 6px}
+.crumbs a{display:inline-block;padding:10px 4px}
+.src{font-size:.88rem;color:var(--muted)}
+.source-note{border:1px solid var(--border);background:var(--surface);color:var(--muted);border-radius:6px;padding:10px 16px;margin:30px 0 6px;font-size:.88rem;line-height:1.8}
+.source-note p{margin:0}
+.exam-cards{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0}
+@media(min-width:40em){.exam-cards{grid-template-columns:repeat(2,1fr)}}
+.exam-card{display:block;border:1px solid var(--border);border-radius:12px;padding:16px 18px;background:var(--surface);color:var(--ink);text-decoration:none}
+.exam-card h3{margin-top:0}
+.exam-meta{font-weight:700;color:var(--accent-deep)}
+.card-link{font-weight:700;color:var(--accent-deep)}
+.muted{color:var(--muted)}
+.points-box{border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:10px;padding:16px 18px;margin:24px 0}
+.qa-list{margin:20px 0}
+.qa-item{border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:0 0 14px;background:var(--surface);color:var(--ink)}
+.qa-q{margin:0 0 10px;font-weight:600;line-height:1.8}
+.qa-num{display:inline-block;background:#8a3f14;color:#fff;font-size:.78rem;border-radius:6px;padding:1px 8px;margin-right:8px;vertical-align:2px}
+.qa-a summary{cursor:pointer;color:var(--accent-deep);font-weight:600;border:1px solid var(--accent-deep);border-radius:8px;display:inline-block;padding:4px 14px;font-size:.9rem}
+.qa-a[open] summary{margin-bottom:10px}
+.qa-ans{border-top:1px dashed var(--border);padding-top:10px;line-height:1.9}
+.qa-check{margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.qa-check .qc-label{font-size:.85rem;color:var(--muted)}
+.qa-check button{padding:4px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer;font-size:.88rem}
+.qa-check button.qc-ok.on{background:#2e4a3a;color:#fff;border-color:#2e4a3a}
+.qa-check button.qc-ng.on{background:#b3543f;color:#fff;border-color:#b3543f}
+#weak-status{color:var(--muted);font-size:.92rem}
+.drill-tools{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+.drill-tools button{border:1px solid var(--accent-deep);background:var(--surface);color:var(--accent-deep);border-radius:999px;padding:6px 18px;font-size:.9rem;cursor:pointer}
+.drill-tools button.on{background:#8a3f14;color:#fff}
+.set-finish{border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--ink);padding:18px;margin:26px 0 6px;text-align:center}
+.set-finish h2{font-size:1.1rem;margin:0 0 8px;border:none;padding:0}
+#set-summary{font-weight:600}
+.next-set-btn{display:inline-block;background:#8a3f14;color:#fff;text-decoration:none;padding:10px 26px;border-radius:6px;font-weight:700}
+.set-list li{margin:8px 0}
+.term-cards{display:grid;grid-template-columns:1fr;gap:14px;margin:20px 0}
+@media(min-width:40em){.term-cards{grid-template-columns:repeat(2,1fr)}}
+.term-card{border:1px solid var(--border);border-radius:10px;padding:16px 18px 10px;background:var(--surface);color:var(--ink)}
+.term-card h3{font-size:1.12rem;margin-bottom:2px}
+.term-reading{font-size:.8rem;color:var(--muted);margin:0 0 6px}
+.term-cat{display:inline-block;font-size:.75rem;color:var(--accent-deep);border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:0 10px;margin-bottom:8px}
+.term-card p{font-size:.94rem;margin-bottom:8px}
+.term-jitsumu{background:var(--bg);color:var(--ink);border-radius:6px;padding:8px 12px;font-size:.9rem}
+.term-jitsumu strong{color:var(--accent-deep)}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{position:static}
