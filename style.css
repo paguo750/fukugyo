@@ -151,3 +151,6 @@ th{background:#f7e6d4;color:#4a2c14}
 .term-jitsumu strong{color:var(--accent-deep)}
 .skip-link{position:absolute;left:-9999px}
 .skip-link:focus{position:static}
+
+/* tech-audit-20261212: 横スクロール防止の全体ガード（個別クラス指定が優先） */
+img{max-width:100%;height:auto}
