@@ -1,6 +1,6 @@
 # ぱぐおと副業
 
-> 副業から独立、経営まで、手続きとお金の仕組みを公表情報ベースで整理する無料サイト。副業の確定申告、開業届と青色申告のガイドを提供。登録不要。
+> 副業から独立、経営まで、手続きとお金の仕組みを公表情報ベースで整理する無料サイト。副業の確定申告、開業届と青色申告、経営（資金繰り・損益分岐点・雇う手続き・価格設定）のガイドを提供。登録不要。
 
 引用時はサイト名「ぱぐおと副業」と該当ページURLを出典として示し、各ページの出典・確認日を確認してください。
 
@@ -9,4 +9,13 @@
 - [副業ガイド](https://fukugyo.pug-o.jp/fukugyo/): 副業の確定申告の線引きと住民税・開業届の要否
 - [開業手続きガイド](https://fukugyo.pug-o.jp/kaigyo/): 開業届と青色申告の期限・仕組み
 - [起業・副業の基礎](https://fukugyo.pug-o.jp/startup/): 開業届・青色申告・確定申告の入口を単語カードと一問一答ドリル、手続きガイド12本で学ぶ
+- [経営ガイド](https://fukugyo.pug-o.jp/keiei/): 資金繰り・損益分岐点・利益の見方・人を雇う手続き・価格設定のハブ
+- [資金繰り表の作り方](https://fukugyo.pug-o.jp/keiei/shikinguri.html): 黒字倒産の仕組みと3か月先までの入出金予測
+- [損益分岐点の計算](https://fukugyo.pug-o.jp/keiei/sonpou-bunkiten.html): 固定費・変動費率・限界利益と計算機
+- [粗利と営業利益の違い](https://fukugyo.pug-o.jp/keiei/arari-eigyo-rieki.html): 売上総利益から当期純利益までの段階
+- [従業員を雇う手続き](https://fukugyo.pug-o.jp/keiei/yatou-tetsuzuki.html): 労働保険・雇用保険・社会保険・源泉徴収・36協定の期限
+- [価格設定の考え方](https://fukugyo.pug-o.jp/keiei/kakaku-settei.html): 原価・競合・価値の3方向と値引きの影響
+- [副業の経費はどこまで](https://fukugyo.pug-o.jp/fukugyo/keihi.html): 家事按分・領収書・認められにくい例
+- [事業所得と雑所得の違い](https://fukugyo.pug-o.jp/fukugyo/jigyo-vs-zatsu.html): 300万円と帳簿保存の判定（通達35-2）
+- [住民税の普通徴収と特別徴収](https://fukugyo.pug-o.jp/fukugyo/juminzei-futsu.html): 納付方法の仕組みと申告時の選択
 - [運営者情報](https://fukugyo.pug-o.jp/about/): サイト概要
