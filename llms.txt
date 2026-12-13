@@ -8,7 +8,7 @@
 - [トップ](https://fukugyo.pug-o.jp/): 副業・独立・経営ガイドの入口
 - [副業ガイド](https://fukugyo.pug-o.jp/fukugyo/): 副業の確定申告の線引きと住民税・開業届の要否
 - [開業手続きガイド](https://fukugyo.pug-o.jp/kaigyo/): 開業届と青色申告の期限・仕組み
-- [起業・副業の基礎](https://fukugyo.pug-o.jp/startup/): 開業届・青色申告・確定申告の入口を単語カードと一問一答ドリル、手続きガイド12本で学ぶ
+- [起業・副業の基礎](https://fukugyo.pug-o.jp/startup/): 開業届・青色申告・確定申告の入口を単語カードと一問一答ドリル、手続きガイドで学ぶ
 - [経営ガイド](https://fukugyo.pug-o.jp/keiei/): 資金繰り・損益分岐点・利益の見方・人を雇う手続き・価格設定のハブ
 - [資金繰り表の作り方](https://fukugyo.pug-o.jp/keiei/shikinguri.html): 黒字倒産の仕組みと3か月先までの入出金予測
 - [損益分岐点の計算](https://fukugyo.pug-o.jp/keiei/sonpou-bunkiten.html): 固定費・変動費率・限界利益と計算機
@@ -18,4 +18,12 @@
 - [副業の経費はどこまで](https://fukugyo.pug-o.jp/fukugyo/keihi.html): 家事按分・領収書・認められにくい例
 - [事業所得と雑所得の違い](https://fukugyo.pug-o.jp/fukugyo/jigyo-vs-zatsu.html): 300万円と帳簿保存の判定（通達35-2）
 - [住民税の普通徴収と特別徴収](https://fukugyo.pug-o.jp/fukugyo/juminzei-futsu.html): 納付方法の仕組みと申告時の選択
+- [副業と社会保険・扶養の関係](https://fukugyo.pug-o.jp/startup/guide-fukugyo-shakai-hoken-fuyo.html): 130万円の壁と税金の扶養の違い、106万円の壁の賃金要件撤廃
+- [確定申告の期限を過ぎたら](https://fukugyo.pug-o.jp/startup/guide-kakutei-kigen-go.html): 期限後申告・無申告加算税・延滞税と還付申告の5年
+- [インボイス2割特例の終了と3割特例](https://fukugyo.pug-o.jp/startup/guide-invoice-nwari-3wari.html): 2割特例は令和8年分まで、3割特例は個人の令和9・10年分、仕入れ経過措置70％
+- [廃業・休業の手続き](https://fukugyo.pug-o.jp/startup/guide-haigyo-kyugyo.html): 廃業届の期限と提出先ごとの届出一覧
+- [取適法（旧下請法）とは](https://fukugyo.pug-o.jp/startup/guide-toriteki-ho.html): 2026年1月施行、従業員数基準と価格協議、フリーランス新法との違い
+- [個人事業主の税金・保険料カレンダー](https://fukugyo.pug-o.jp/startup/guide-nenkan-zeikin-calendar.html): 確定申告・住民税・予定納税・個人事業税の支払い時期
+- [インボイス登録をやめたいとき](https://fukugyo.pug-o.jp/startup/guide-invoice-torikeshi.html): 登録取消届は前年12月17日まで、やめた後の課税事業者の判定
+- [個人事業主の年金](https://fukugyo.pug-o.jp/startup/guide-kojinnushi-nenkin.html): 付加年金・国民年金基金・iDeCo（2026年12月から月75,000円）・小規模企業共済の違い
 - [運営者情報](https://fukugyo.pug-o.jp/about/): サイト概要
