@@ -198,4 +198,9 @@
     <loc>https://fukugyo.pug-o.jp/startup/guide-furusato-fukugyo.html</loc>
   </url>
   <url><loc>https://fukugyo.pug-o.jp/startup/guide-nenmatsu-chosei-fukugyo.html</loc></url>
+  <url>
+    <loc>https://fukugyo.pug-o.jp/startup/guide-kojinnushi-nenmatsu-yarukoto.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
