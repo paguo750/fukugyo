@@ -239,4 +239,9 @@
     <priority>0.7</priority>
   </url>
   <url><loc>https://fukugyo.pug-o.jp/guide/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url>
+    <loc>https://fukugyo.pug-o.jp/startup/guide-kiso-kojo-2026.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
