@@ -6,11 +6,11 @@
 
 ## 主要ページ
 - [トップ](https://fukugyo.pug-o.jp/): 副業・独立・経営ガイドの入口
-- [副業・独立・経営ガイド一覧](https://fukugyo.pug-o.jp/guide/): 確定申告・開業届・経営・単語カードへの段階別入口を束ねたハブ
+- [副業・独立・経営ガイド一覧](https://fukugyo.pug-o.jp/guide/): 確定申告・開業届・経営・単語カードへの段階別入口を束ねたページ
 - [副業ガイド](https://fukugyo.pug-o.jp/fukugyo/): 副業の確定申告の線引きと住民税・開業届の要否
 - [開業手続きガイド](https://fukugyo.pug-o.jp/kaigyo/): 開業届と青色申告の期限・仕組み
 - [起業・副業の基礎](https://fukugyo.pug-o.jp/startup/): 開業届・青色申告・確定申告の入口を単語カードと一問一答ドリル、手続きガイドで学ぶ
-- [経営ガイド](https://fukugyo.pug-o.jp/keiei/): 資金繰り・損益分岐点・利益の見方・人を雇う手続き・価格設定のハブ
+- [経営ガイド](https://fukugyo.pug-o.jp/keiei/): 資金繰り・損益分岐点・利益の見方・人を雇う手続き・価格設定のページ
 - [資金繰り表の作り方](https://fukugyo.pug-o.jp/keiei/shikinguri.html): 黒字倒産の仕組みと3か月先までの入出金予測
 - [損益分岐点の計算](https://fukugyo.pug-o.jp/keiei/sonpou-bunkiten.html): 固定費・変動費率・限界利益と計算機
 - [粗利と営業利益の違い](https://fukugyo.pug-o.jp/keiei/arari-eigyo-rieki.html): 売上総利益から当期純利益までの段階
