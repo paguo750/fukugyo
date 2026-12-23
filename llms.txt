@@ -27,4 +27,4 @@
 - [個人事業主の税金・保険料カレンダー](https://fukugyo.pug-o.jp/startup/guide-nenkan-zeikin-calendar.html): 確定申告・住民税・予定納税・個人事業税の支払い時期
 - [インボイス登録をやめたいとき](https://fukugyo.pug-o.jp/startup/guide-invoice-torikeshi.html): 登録取消届は前年12月17日まで、やめた後の課税事業者の判定
 - [個人事業主の年金](https://fukugyo.pug-o.jp/startup/guide-kojinnushi-nenkin.html): 付加年金・国民年金基金・iDeCo（2026年12月から月75,000円）・小規模企業共済の違い
-- [運営者情報](https://fukugyo.pug-o.jp/about/): サイト概要
+- [サイト情報](https://fukugyo.pug-o.jp/about/): サイト概要
